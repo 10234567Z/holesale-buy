@@ -1,0 +1,18 @@
+{
+  "format": "holesale/labels/v1",
+  "title": "Solar System labels",
+  "width": 85,
+  "height": 55,
+  "minWidth": 55,
+  "minHeight": 55,
+  "labels": [
+    {"name":"Mercury","url":"https://science.nasa.gov/mercury/"},
+    {"name":"Venus","url":"https://science.nasa.gov/venus/"},
+    {"name":"Earth","url":"https://science.nasa.gov/earth/"},
+    {"name":"Mars","url":"https://science.nasa.gov/mars/"},
+    {"name":"Jupiter","url":"https://science.nasa.gov/jupiter/"},
+    {"name":"Saturn","url":"https://science.nasa.gov/saturn/"},
+    {"name":"Uranus","url":"https://science.nasa.gov/uranus/"},
+    {"name":"Neptune","url":"https://science.nasa.gov/neptune/"}
+  ]
+}
